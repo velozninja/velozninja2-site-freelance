@@ -1,0 +1,42 @@
+h1{
+    background-color: #6933E8;
+    color: rgb(255, 255, 255);
+    align-self: center;
+    align-content: center;
+    text-align: center;
+    font-family: sans-serif;
+    padding: 20px;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 25px;
+}
+header{
+    background-color: black;
+    color: white;
+    padding: 20px;
+
+    
+}
+a{
+    background-color: #6933E8;
+    color: white;
+    align-items: center;
+    text-align: center;
+    line-break:inherit;
+    text-decoration: none;
+    padding: 30px;
+    border-radius: 35px;
+    margin: 0 auto;
+    align-self: center;
+    width: fit-content;
+    display: block;
+}
+
+main{
+    background-color: black;
+    padding: 25%;
+    align-content: center; 
+    gap: 75px  ;
+    display: flex;
+    flex-direction: column;
+}
