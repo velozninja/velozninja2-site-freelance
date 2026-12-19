@@ -1,42 +1,107 @@
-h1{
-    background-color: #6933E8;
-    color: rgb(255, 255, 255);
-    align-self: center;
-    align-content: center;
-    text-align: center;
-    font-family: sans-serif;
-    padding: 20px;
-    margin-left: 25%;
-    margin-right: 25%;
-    border-radius: 25px;
+:root {
+    color-scheme: dark;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #000;
 }
-header{
-    background-color: black;
-    color: white;
-    padding: 20px;
 
-    
+* {
+    box-sizing: border-box;
 }
-a{
-    background-color: #6933E8;
-    color: white;
-    align-items: center;
-    text-align: center;
-    line-break:inherit;
-    text-decoration: none;
-    padding: 30px;
-    border-radius: 35px;
+
+body {
+    min-width: 280px;
+    min-height: 100vh;
+    margin: 0;
+    background: #000;
+    color: #fff;
+}
+
+.skip-link {
+    position: fixed;
+    top: 0;
+    left: 1rem;
+    z-index: 10;
+    padding: 0.75rem 1rem;
+    border-radius: 0 0 0.5rem 0.5rem;
+    background: #fff;
+    color: #111;
+    font-weight: 700;
+    transform: translateY(-120%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+.site-header {
+    padding: clamp(1rem, 4vw, 2rem);
+    border-bottom: 2px solid #6933e8;
+}
+
+.site-header h1 {
+    width: min(100%, 42rem);
     margin: 0 auto;
-    align-self: center;
-    width: fit-content;
-    display: block;
+    padding: clamp(1rem, 4vw, 1.25rem);
+    border-radius: 1.25rem;
+    background: #6933e8;
+    color: #fff;
+    font-size: clamp(1.75rem, 7vw, 3rem);
+    line-height: 1.1;
+    text-align: center;
 }
 
-main{
-    background-color: black;
-    padding: 25%;
-    align-content: center; 
-    gap: 75px  ;
+.portfolio-links {
+    display: grid;
+    min-height: calc(100vh - 12rem);
+    place-items: center;
+    padding: clamp(2rem, 8vw, 5rem) 1rem;
+}
+
+.links-list {
+    display: grid;
+    width: min(100%, 42rem);
+    gap: 1.5rem;
+}
+
+.profile-link {
     display: flex;
-    flex-direction: column;
+    min-height: 56px;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1.25rem;
+    border: 3px solid #6933e8;
+    border-radius: 999px;
+    background: #6933e8;
+    color: #fff;
+    font-size: clamp(1.125rem, 4vw, 1.35rem);
+    font-weight: 700;
+    text-align: center;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+}
+
+.profile-link:hover {
+    border-color: #fff;
+    background: #5421c7;
+}
+
+.profile-link:focus-visible,
+.skip-link:focus-visible {
+    outline: 4px solid #ffbf47;
+    outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+    .site-header {
+        padding: 0.75rem;
+    }
+
+    .portfolio-links {
+        min-height: calc(100vh - 9rem);
+        padding: 1.5rem 0.75rem;
+    }
+
+    .profile-link {
+        border-radius: 1rem;
+    }
 }

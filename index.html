@@ -3,17 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My portfolio</title>
+    <meta name="theme-color" content="#6933e8">
+    <title>Portfólio de Breno</title>
+    <meta name="description" content="Acesse os perfis profissionais de Breno no GitHub e no Instagram.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Meu portfolio</h1>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <header class="site-header">
+        <h1>Meu portfólio</h1>
     </header>
-    <main>
-        <a href="https://github.com/velozninja">Meu github</a>
-        <a href="https://www.instagram.com/devbreno.java?rpxt=MTRtaXNleWFxNnU5bA==">Meu Instagram</a>
+
+    <main id="conteudo-principal" class="portfolio-links">
+        <nav aria-label="Perfis sociais" class="links-list">
+            <a class="profile-link" href="https://github.com/velozninja" rel="noopener noreferrer">
+                Meu GitHub
+            </a>
+            <a class="profile-link" href="https://www.instagram.com/devbreno.java" rel="noopener noreferrer">
+                Meu Instagram
+            </a>
+        </nav>
     </main>
-    
 </body>
 </html>
